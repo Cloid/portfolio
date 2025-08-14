@@ -65,8 +65,7 @@ const Hero = () => {
   const four = (
     <>
       <p>
-        I'm a software developer passionate about crafting interactive and intuitive digital
-        experiences through code.
+        Coding and Learning.
       </p>
     </>
   );
