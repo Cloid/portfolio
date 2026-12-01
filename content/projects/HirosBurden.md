@@ -5,7 +5,7 @@ github: 'https://github.com/Cloid/hirosburden'
 external: 'https://cloid.github.io/hirosburden/'
 tech:
   - Phaser
-  - Typescript
+  - TypeScript
 showInProjects: true
 ---
 

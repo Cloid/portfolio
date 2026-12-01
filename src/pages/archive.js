@@ -173,7 +173,9 @@ const ArchivePage = ({ location, data }) => {
                   const { date, github, external, title, tech, company } = node.frontmatter;
                   return (
                     <tr key={i} ref={el => (revealProjects.current[i] = el)}>
-                      <td className="overline year">{`${new Date(date).getFullYear()}`}</td>
+                      <td className="overline year">
+                        {/^\d{4}/.test(date) ? new Date(date).getFullYear() : '—'}
+                      </td>
 
                       <td className="title">{title}</td>
 

@@ -81,11 +81,11 @@ const Footer = () => (
       </ul>
     </StyledSocialLinks>
 
-    <StyledCredit tabindex="-1">
+    <StyledCredit tabIndex="-1">
       <a href="https://github.com/Cloid/portfolio">
         <div>Built by Miguelcloid Reniva</div>
       </a>
-      <div>Inspired by Brittany Chieng's website</div>
+      <div>Inspired by Brittany Chiang's website</div>
     </StyledCredit>
   </StyledFooter>
 );

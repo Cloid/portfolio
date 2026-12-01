@@ -1,11 +1,16 @@
 ---
 date: '2024-05-01'
-title: 'Software Developer'
+title: 'Volunteer Programmer'
 company: 'Hack For LA'
 location: 'Los Angeles, CA'
-range: 'May 2024 - Present'
+range: 'May 2024 - May 2025'
+showInExperience: true
 url: 'https://www.hackforla.org/'
+tech:
+  - JavaScript
+  - Responsive Design
+  - Code Review
 ---
 
-- Maintaining a website where volunteers could share their projects and find more help, facilitating smoother collaboration and community involvement
-- Fixed various software issues promptly and incorporated new features based on user feedback
+- Resolved embedded-video compatibility and mobile-sizing issues by replacing iframe embeds and adjusting responsive dimensions.
+- Reviewed JavaScript data-loading refactors against the live site and requested simpler logic for readability and debugging.

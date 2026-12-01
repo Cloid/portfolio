@@ -5,6 +5,11 @@ company: 'Baskin School of Engineering'
 location: 'Santa Cruz, CA'
 range: 'Sept. 2020 - Jun. 2021'
 url: 'https://engineering.ucsc.edu/'
+tech:
+  - C++
+  - Python
+  - Unreal Engine
+  - CARLA
 ---
 
 - Implemented a behavior tree to follow procedural generated roads to be used with various cars types utilizing C++, Python, Unreal Engine 4, CARLA Simulator, and OpenStreetMaps

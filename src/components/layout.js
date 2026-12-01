@@ -19,7 +19,9 @@ const Layout = ({ children, location }) => {
     const allLinks = Array.from(document.querySelectorAll('a'));
     if (allLinks.length > 0) {
       allLinks.forEach(link => {
-        if (link.host !== window.location.host) {
+        const isWebLink = link.protocol === 'http:' || link.protocol === 'https:';
+
+        if (isWebLink && link.host !== window.location.host) {
           link.setAttribute('rel', 'noopener noreferrer');
           link.setAttribute('target', '_blank');
         }
@@ -28,6 +30,11 @@ const Layout = ({ children, location }) => {
   };
 
   useEffect(() => {
+    if (isHome) {
+      handleExternalLinks();
+      return;
+    }
+
     if (isLoading) {
       return;
     }
@@ -44,7 +51,27 @@ const Layout = ({ children, location }) => {
     }
 
     handleExternalLinks();
-  }, [isLoading]);
+  }, [isHome, isLoading, location.hash]);
+
+  if (isHome) {
+    return (
+      <>
+        <Head />
+
+        <div id="root">
+          <ThemeProvider theme={theme}>
+            <GlobalStyle />
+
+            <a className="skip-to-content" href="#main-content">
+              Skip to Content
+            </a>
+
+            <div id="content">{children}</div>
+          </ThemeProvider>
+        </div>
+      </>
+    );
+  }
 
   return (
     <>

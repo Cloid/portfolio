@@ -4,7 +4,7 @@ title: 'UCSC Dining Hall Menu - Alexa Skill'
 github: ''
 external: 'https://devpost.com/software/ask-alexa-about-ucsc-dining-hall-menu'
 tech:
-  - Unity
+  - Alexa
 showInProjects: true
 ---
 

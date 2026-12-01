@@ -1,16 +1,16 @@
 import { css } from 'styled-components';
 
 const prismColors = {
-  bg: `#112340`,
-  lineHighlight: `#1d2d50`,
-  blue: `#5ccfe6`,
-  purple: `#c3a6ff`,
-  green: `#bae67e`,
-  yellow: `#ffd580`,
-  orange: `#ffae57`,
-  red: `#ef6b73`,
-  grey: `#a2aabc`,
-  comment: `#8695b799`,
+  bg: `#242424`,
+  lineHighlight: `#454545`,
+  blue: `#e0e0e0`,
+  purple: `#f0f0f0`,
+  green: `#d1d1d1`,
+  yellow: `#eeeeee`,
+  orange: `#c4c4c4`,
+  red: `#bdbdbd`,
+  grey: `#c4c4c4`,
+  comment: `#a6a6a6`,
 };
 
 // https://www.gatsbyjs.org/packages/gatsby-remark-prismjs

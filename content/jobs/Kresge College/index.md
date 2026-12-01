@@ -5,6 +5,10 @@ company: 'Kresge College'
 location: 'Santa Cruz, CA'
 range: 'Sept. 2018 - Aug. 2021'
 url: 'https://kresge.ucsc.edu/'
+tech:
+  - Operations
+  - Communication
+  - Leadership
 ---
 
 - Efficiently handled high call volume and provided exceptional support to distressed students during periods of solo office coverage

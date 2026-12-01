@@ -5,6 +5,10 @@ company: 'Cowell College'
 location: 'Santa Cruz, CA'
 range: 'Dec. 2018 - Jun. 2021'
 url: 'https://cowell.ucsc.edu/'
+tech:
+  - Research
+  - Data Analysis
+  - Leadership
 ---
 
 - Coordinated public networking events for students, alumni, and professors to foster academic research

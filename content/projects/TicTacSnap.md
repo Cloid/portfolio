@@ -2,7 +2,7 @@
 date: '3'
 title: 'TicTacSnap'
 github: 'https://github.com/Cloid/tictacsnap'
-external: 'https://www.vanderbilt.edu/'
+external: ''
 tech:
   - SnapchatAPI
   - Glitch

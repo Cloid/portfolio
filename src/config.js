@@ -23,22 +23,18 @@ module.exports = {
     },
     {
       name: 'Experience',
-      url: '/#jobs',
+      url: '/#experience',
     },
     {
       name: 'Projects',
       url: '/#projects',
     },
-    {
-      name: 'Contact',
-      url: '/#contact',
-    },
   ],
 
   colors: {
-    green: '#64ffda',
-    navy: '#0a192f',
-    darkNavy: '#020c1b',
+    green: '#e0e0e0',
+    navy: '#171717',
+    darkNavy: '#121212',
   },
 
   srConfig: (delay = 200, viewFactor = 0.25) => ({

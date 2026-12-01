@@ -11,8 +11,8 @@ tech:
   - Fungus
 ---
 
-University of California Capstone project.
+A two-player cooperative game developed as a UC Santa Cruz capstone, combining combat, puzzles, and narrative.
 
-Cooperative side-scrolling beat-em-up game.
+As lead programmer, I coordinated the programming team and weekly builds across departments. I implemented the dialogue system, online multiplayer, and puzzle mechanics.
 
-Fight monsters, save the kingdom, and... Fall in love? A co-op side-scrolling beat-em-up about two girls trying to find balance between duty and self.
+The team released a playable game with local and online co-op; the project site includes a download and gameplay footage.

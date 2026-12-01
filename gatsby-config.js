@@ -4,7 +4,7 @@ module.exports = {
   siteMetadata: {
     title: 'Miguelcloid Reniva',
     description:
-      'Miguelcloid Reniva is a software developer who passionate about crafting immersive and intuitive digital experiences through code.',
+      'Miguelcloid Reniva is a software developer with experience in application development, React, test automation, and troubleshooting.',
     siteUrl: 'https://cloid.me', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '@cloidqt',

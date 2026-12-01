@@ -10,4 +10,4 @@ tech:
   - Node
 ---
 
-A whiteboarding web app for collaborative idea brainstorming through wireframes using MERN stack
+A collaborative whiteboarding application for brainstorming through wireframes, built with MongoDB, Express, React, and Node.js. The repository contains the frontend and backend source and instructions for running both locally.

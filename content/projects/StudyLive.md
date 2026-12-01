@@ -4,8 +4,7 @@ title: 'StudyLive'
 github: 'https://github.com/Cloid/studylive'
 external: 'https://devpost.com/software/studylive'
 tech:
-  - React
-  - ES6
+  - Bootstrap
   - Glitch
 showInProjects: true
 ---

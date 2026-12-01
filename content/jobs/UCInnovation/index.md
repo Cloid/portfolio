@@ -4,10 +4,14 @@ title: 'Software Developer'
 company: 'UC Innovation'
 location: 'Irvine, CA'
 range: 'Jan. 2022 - Apr. 2023'
+showInExperience: true
 url: 'https://www.ucinnovation.com/s/'
+tech:
+  - Salesforce
+  - QA Automation
+  - Payment Logic
 ---
 
-- Developed a Salesforce fundraising app utilizing libraries based on Java, JavaScript, and SQL enabling seamless fundraising transactions with numerous institutions worldwide
-- Created a dynamic object creation tool for QA testing and Rapid Prototyping reducing testing time by 50%
-- Streamlined business/tax logic by revamping legacy payment system to align with user settings and input
-- Refactor code for runtime and storage efficiency across different components
+- Automated QA data setup by generating batches of Salesforce test records, replacing manual creation and populating empty sandboxes for functional demos.
+- Developed features for a Salesforce fundraising application supporting institutional fundraising transactions.
+- Reworked legacy payment and tax logic to reflect user settings and inputs; refactored components for runtime and storage efficiency.
