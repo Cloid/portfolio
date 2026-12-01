@@ -1,0 +1,3 @@
+[build.environment]
+  # Use Sharp's compatible prebuilt binaries instead of the build image's libvips.
+  SHARP_IGNORE_GLOBAL_LIBVIPS = "1"
