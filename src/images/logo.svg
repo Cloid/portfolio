@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>Cloid logo</title>
+  <polygon points="256,18 462,137 462,375 256,494 50,375 50,137" fill="#171717" stroke="#e0e0e0" stroke-width="30" stroke-linejoin="round"/>
+  <path d="M321 197A63 63 0 0 0 195 205V315A63 63 0 0 0 321 323" fill="none" stroke="#e0e0e0" stroke-width="34"/>
+</svg>
