@@ -858,10 +858,6 @@ const IndexPage = ({ location }) => {
 
             <footer className="footer">
               <p>
-                Have a role, project, or idea you&apos;d like to discuss?{' '}
-                <a href={`mailto:${email}`}>Send me a note.</a>
-              </p>
-              <p>
                 Built by Miguelcloid Reniva with Gatsby and styled-components. The redesign is
                 inspired by{' '}
                 <a href="https://brittanychiang.com/">Brittany Chiang&apos;s portfolio</a>.
